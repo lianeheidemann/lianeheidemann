@@ -301,9 +301,6 @@ Private diary app for Android, offline and without an account, with rich text,
 photos, voice notes, tags, calendar, PIN lock and light/dark themes.
 </p>
 <p><code>JavaScript</code> <code>HTML/CSS</code> <code>Android</code> <code>Java</code></p>
-<a href="https://github.com/lianeheidemann/my-diary-app">
-<img src="assets/projects/interface/interface-my-diary-v1.png" width="100%" alt="My Diary home and page editor screens" style="max-width: 100%; height: auto;">
-</a>
 <br><br>
 </td>
 
