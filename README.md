@@ -284,7 +284,7 @@ and exporting ready-to-use animations and images.
 </tr>
 
 <tr>
-<td align="center" colspan="2" width="100%" valign="top">
+<td align="center" width="50%" style="width:50%;" valign="top">
 <br>
 <a href="https://github.com/lianeheidemann/my-diary-app">
 <picture>
@@ -302,10 +302,12 @@ photos, voice notes, tags, calendar, PIN lock and light/dark themes.
 </p>
 <p><code>JavaScript</code> <code>HTML/CSS</code> <code>Android</code> <code>Java</code></p>
 <a href="https://github.com/lianeheidemann/my-diary-app">
-<img src="assets/projects/interface/interface-my-diary-v1.png" width="420" alt="My Diary home and page editor screens" style="max-width: 100%; height: auto;">
+<img src="assets/projects/interface/interface-my-diary-v1.png" width="100%" alt="My Diary home and page editor screens" style="max-width: 100%; height: auto;">
 </a>
 <br><br>
 </td>
+
+<td width="50%" style="width:50%;"></td>
 </tr>
 </table>
 
