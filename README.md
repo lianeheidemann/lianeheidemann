@@ -200,7 +200,7 @@ as I continue learning and growing in tech. 🦾
 
 <h2 align="center">Featured Projects</h2>
 
-<p align="center">Four projects showcasing mobile development, game development, artificial intelligence, and developer tools.</p>
+<p align="center">Five projects showcasing mobile development, game development, artificial intelligence, and developer tools.</p>
 
 <table width="100%" style="width:100%; table-layout:fixed;"><colgroup><col width="50%"><col width="50%"></colgroup>
 <tr>
@@ -279,6 +279,27 @@ Flutter app for importing sprite sheets, editing frames,
 and exporting ready-to-use animations and images.
 </p>
 <p><code>Flutter</code> <code>Dart</code> <code>Riverpod</code></p>
+<br><br>
+</td>
+</tr>
+
+<tr>
+<td align="center" colspan="2" width="100%" valign="top">
+<br>
+<a href="https://github.com/lianeheidemann/my-diary-app">
+<img src="assets/projects/logos/my-diary-logo.png" height="90" alt="My Diary logo">
+</a>
+<br><br>
+<strong><a href="https://github.com/lianeheidemann/my-diary-app">My Diary</a></strong>
+<br><br>
+<p>
+Private diary app for Android, offline and without an account, with rich text,
+photos, voice notes, tags, calendar, PIN lock and light/dark themes.
+</p>
+<p><code>JavaScript</code> <code>HTML/CSS</code> <code>Android</code> <code>Java</code></p>
+<a href="https://github.com/lianeheidemann/my-diary-app">
+<img src="assets/projects/interface/interface-my-diary-v1.png" width="420" alt="My Diary home and page editor screens" style="max-width: 100%; height: auto;">
+</a>
 <br><br>
 </td>
 </tr>
