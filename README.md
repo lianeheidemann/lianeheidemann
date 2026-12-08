@@ -287,7 +287,11 @@ and exporting ready-to-use animations and images.
 <td align="center" colspan="2" width="100%" valign="top">
 <br>
 <a href="https://github.com/lianeheidemann/my-diary-app">
-<img src="assets/projects/logos/my-diary-logo.png" height="90" alt="My Diary logo">
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="./assets/projects/logos/my-diary-logo-dark.png?v=1">
+<source media="(prefers-color-scheme: light)" srcset="./assets/projects/logos/my-diary-logo-light.png?v=1">
+<img src="./assets/projects/logos/my-diary-logo-light.png?v=1" height="90" alt="My Diary logo">
+</picture>
 </a>
 <br><br>
 <strong><a href="https://github.com/lianeheidemann/my-diary-app">My Diary</a></strong>
