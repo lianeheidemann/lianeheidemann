@@ -347,9 +347,9 @@ photos, voice notes, tags, calendar, PIN lock and light/dark themes.
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/image/github-stats.svg?v=42-21-27-4054-2026">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/image/github-stats-light.svg?v=42-21-27-4054-2026">
-    <img src="./assets/image/github-stats-light.svg?v=42-21-27-4054-2026" alt="Live GitHub statistics for Liane Heidemann" style="display:block; width:100%; max-width:100%; height:auto;">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/image/github-stats.svg?v=42-21-28-4061-2026">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/image/github-stats-light.svg?v=42-21-28-4061-2026">
+    <img src="./assets/image/github-stats-light.svg?v=42-21-28-4061-2026" alt="Live GitHub statistics for Liane Heidemann" style="display:block; width:100%; max-width:100%; height:auto;">
   </picture>
 </p>
 
