@@ -12,7 +12,7 @@
 
 <p align="center">
   🌐 Belém - PA, Brazil<br><br>
-  Computer Science Undergraduate<br>
+  Computer Science Undergraduate at CESUPA<br>
   Member of <a href="https://www.labit.ufpa.br/">LABit · UFPA</a>
 </p>
 
