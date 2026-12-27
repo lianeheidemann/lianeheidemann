@@ -327,7 +327,7 @@ photos, voice notes, tags, calendar, PIN lock and light/dark themes.
 <strong><a href="https://github.com/lianeheidemann/svg-motion-gallery">SVG Motion Gallery</a></strong>
 <br>
 <p>Mobile app for browsing, previewing, and editing animated SVG files.<br><code>Flutter</code> <code>Dart</code> <code>SVG</code></p>
-<a href="https://github.com/lianeheidemann/svg-motion-gallery"><img src="./assets/projects/interface/svg-gallery-interface-v10.webp" alt="Animated preview of five SVG Motion Gallery screens" style="display:block; width:100%; max-width:100%; height:auto;"></a>
+<a href="https://github.com/lianeheidemann/svg-motion-gallery"><img src="./assets/projects/interface/svg-gallery-interface-v11.webp" alt="Animated preview of five SVG Motion Gallery screens" style="display:block; width:100%; max-width:100%; height:auto;"></a>
 <br><br>
 </td>
 </tr>
