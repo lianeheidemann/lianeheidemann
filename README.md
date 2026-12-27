@@ -317,9 +317,9 @@ photos, voice notes, tags, calendar, PIN lock and light/dark themes.
 <td align="center" width="100%" valign="top">
 <br>
 <picture>
-<source media="(max-width: 600px)" srcset="./assets/projects/logos/icon-svg-gallery-v2-5.png" height="40">
-<source srcset="./assets/projects/logos/icon-svg-gallery-v2-5.png" width="114" height="88">
-<img src="./assets/projects/logos/icon-svg-gallery-v2-5.png" alt="SVG Motion Gallery butterfly icon" style="max-width: 100%; height: auto;">
+<source media="(max-width: 600px)" srcset="./assets/projects/logos/icon-svg-gallery-v2-5.png">
+<source srcset="./assets/projects/logos/icon-svg-gallery-v2-5.png">
+<img src="./assets/projects/logos/icon-svg-gallery-v2-5.png" alt="SVG Motion Gallery butterfly icon" height="120">
 </picture>
 <br><br>
 <img src="./assets/projects/logos/svg-motion-gallery-ellipsis.svg" width="82" alt="Animated three-dot loading icon">
