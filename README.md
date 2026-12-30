@@ -263,6 +263,7 @@ favorites, and an AI assistant for the Círio of Nazaré.
 
 <td align="center" width="50%" style="width:50%;" valign="top">
 <br>
+<a href="https://github.com/lianeheidemann/sprite-flow-app">
 <picture>
 <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/projects/logos/spriteflow-logo-dark.png?v=2" width="65" height="60">
 <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="./assets/projects/logos/spriteflow-logo-light.png?v=2" width="65" height="60">
@@ -270,10 +271,10 @@ favorites, and an AI assistant for the Círio of Nazaré.
 <source media="(prefers-color-scheme: light)" srcset="./assets/projects/logos/spriteflow-logo-light.png?v=2" width="95" height="88">
 <img src="./assets/projects/logos/spriteflow-logo-light.png?v=2" alt="SpriteFlow logo" style="max-width: 100%; height: auto;">
 </picture>
+</a>
 <br><br>
-<strong>SpriteFlow</strong>
+<strong><a href="https://github.com/lianeheidemann/sprite-flow-app">SpriteFlow</a></strong>
 <br><br>
-<img src="./assets/badge/early-project.svg?v=1" height="20" alt="Early Project">
 <p>
 Flutter app for importing sprite sheets, editing frames,
 and exporting ready-to-use animations and images.
