@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="190" viewBox="0 0 1200 190" role="img" aria-labelledby="title description">
   <title id="title">Liane Heidemann GitHub live stats</title>
-  <desc id="description">Automatically updated GitHub statistics: public repositories, stars earned, followers and 2026 contributions.</desc>
+  <desc id="description">Automatically updated GitHub statistics: public repositories, stars earned, followers and 2027 contributions.</desc>
 
   <defs>
     <linearGradient id="background" x1="0" y1="0" x2="1200" y2="190" gradientUnits="userSpaceOnUse">
@@ -81,8 +81,8 @@
     <g transform="translate(882 50)">
       <rect width="246" height="96" rx="17" fill="#071426" fill-opacity="0.86" stroke="#22d3ee" stroke-opacity="0.52"/>
       <path d="M113 18h20M123 8v20" stroke="#67e8f9" stroke-width="2.2" stroke-linecap="round" filter="url(#glow)"/>
-      <text x="123" y="57" class="value" fill="#f8fafc">3791</text>
-      <text x="123" y="82" class="label" fill="#67e8f9">CONTRIBUTIONS 2026</text>
+      <text x="123" y="57" class="value" fill="#f8fafc">0</text>
+      <text x="123" y="82" class="label" fill="#67e8f9">CONTRIBUTIONS 2027</text>
     </g>
   </g>
 
